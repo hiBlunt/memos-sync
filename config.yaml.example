@@ -1,0 +1,9 @@
+repo_path: "../your-hugo-site"
+content_path: "content/posts"
+include_tags:
+  - "#sync"
+host: "127.0.0.1"
+port: 8080
+git_auto_push: true
+tokens:
+  - "your-secret-token"

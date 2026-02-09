@@ -1,0 +1,10 @@
+# Binaries
+*.exe
+memos-sync
+
+# Configuration
+config.yaml
+
+# Go workspace
+go.work
+.vscode/
