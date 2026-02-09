@@ -14,7 +14,7 @@ Memos Sync is a lightweight Go-based service that synchronizes [Memos](https://u
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/memos-sync.git
+   git clone https://github.com/hiBlunt/memos-sync.git
    cd memos-sync
    ```
 
